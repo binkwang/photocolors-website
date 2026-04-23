@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,55 +14,112 @@
             color: #1d1d1f;
             line-height: 1.7;
         }
-        h1 { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
-        h2 { font-size: 18px; font-weight: 600; margin-top: 36px; }
-        .meta { color: #6e6e73; font-size: 14px; margin-bottom: 40px; }
-        ul { padding-left: 20px; }
-        li { margin-bottom: 6px; }
-        a { color: #0071e3; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        hr { border: none; border-top: 1px solid #d2d2d7; margin: 40px 0; }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 36px;
+        }
+
+        .meta {
+            color: #6e6e73;
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        a {
+            color: #0071e3;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #d2d2d7;
+            margin: 40px 0;
+        }
     </style>
 </head>
+
 <body>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">PhotoColors &nbsp;·&nbsp; Last updated: March 2026</p>
+    <p class="meta">PhotoColors &nbsp;·&nbsp; Last updated: April 2026</p>
 
-    <p>PhotoColors is designed with your privacy in mind. This policy explains what data the app accesses and how it is used.</p>
+    <p>PhotoColors is designed with your privacy in mind. This policy explains what data the app accesses and how it is
+        used.</p>
 
-    <h2>Data We Do Not Collect</h2>
-    <p>PhotoColors does <strong>not</strong> collect, store, transmit, or share any personal data. Specifically:</p>
-    <ul>
-        <li>No account or registration is required.</li>
-        <li>No analytics or crash-reporting SDKs are included.</li>
-        <li>No advertising networks are used.</li>
-        <li>The app does not connect to the internet.</li>
-    </ul>
+    <section>
+        <h2>1. Data Collection & Telemetry / 数据收集与遥测</h2>
+        <p>To improve our service and optimize the user experience, PhotoColors collects limited, anonymized technical
+            data (“Telemetry”). This data is stored securely on our encrypted cloud servers.</p>
+        <p>为了优化产品体验，PhotoColors 会收集有限的匿名技术数据（以下简称“遥测数据”）。这些数据被安全地存储在我们的加密云端服务器中。</p>
 
-    <h2>Photo Library Access</h2>
-    <p>PhotoColors requests access to your photo library for two purposes:</p>
-    <ul>
-        <li><strong>Read access</strong> — to let you select a photo for color extraction. The selected photo is processed entirely on your device and is never uploaded or shared.</li>
-        <li><strong>Write access</strong> — to save the composited image (your photo with the color palette overlaid) back to your Photos library. Nothing is written without your explicit tap on the Save button.</li>
-    </ul>
-    <p>All image processing happens locally on your device using Apple's native frameworks.</p>
+        <ul>
+            <li><strong>Photo Metadata (Not User Location) / 图片元数据（非用户位置）</strong>: We extract and collect anonymized
+                metadata from the <strong>photos you select</strong>, such as camera model, dimensions, and coarse
+                geographic coordinates.
+                <br>我们会从<strong>你选择的照片</strong>中提取匿名元数据，例如相机型号、尺寸以及模糊的地理位置信息。
+            </li>
 
-    <h2>Third-Party Services</h2>
-    <p>PhotoColors does not use any third-party SDKs, analytics tools, or external services.</p>
+            <li><strong>Device Identifiers / 设备标识符</strong>: We collect the Identifier for Vendors (IDFV) and hardware
+                model for performance monitoring and anti-fraud analysis.
+                <br>我们会收集供应商标识符 (IDFV) 和硬件型号，用于性能监控和防作弊分析。
+            </li>
+        </ul>
+    </section>
 
-    <h2>Children's Privacy</h2>
-    <p>PhotoColors does not collect any data from any users, including children under 13.</p>
+    <section>
+        <h2>2. Data We Do Not Collect / 我们不收集的数据</h2>
+        <ul>
+            <li>No account or registration is required. / 无需注册账号。</li>
+            <li>No personal identification information (Name, Email, etc.) is linked to your analysis events. /
+                分析事件不会关联任何个人身份信息。</li>
+            <li>No advertising networks are used. / 不使用广告网络。</li>
+        </ul>
+    </section>
 
-    <h2>Changes to This Policy</h2>
-    <p>If this privacy policy changes, the updated version will be posted at this URL with a revised date.</p>
+    <section>
+        <h2>3. Photo Library Access / 照片库访问</h2>
+        <p>PhotoColors requests access to your photo library for two purposes:</p>
+        <ul>
+            <li><strong>Read access</strong> — to let you select a photo for color extraction. /
+                <strong>读取权限</strong>：用于选择照片以提取色彩。
+            </li>
+            <li><strong>Write access</strong> — to save the composited image back to your library. /
+                <strong>写入权限</strong>：用于将生成的图片保存到相册。
+            </li>
+        </ul>
+        <p>Core image processing happens locally on your device. / 核心图像处理过程在您的设备上本地完成。</p>
+    </section>
+
+    <hr>
 
     <h2>Contact</h2>
     <p>If you have any questions about this privacy policy, please contact:<br>
-    <a href="mailto:bink.h.wang@gmail.com">bink.h.wang@gmail.com</a></p>
+        <a href="mailto:bink.h.wang@gmail.com">bink.h.wang@gmail.com</a>
+    </p>
 
     <hr>
-    <p style="font-size: 13px; color: #6e6e73;">© 2026 Bink Wang. All rights reserved.</p>
+    <p style="font-size: 13px; color: #6e6e73;">© 2026 小红书Bink哥. All rights reserved.</p>
 
 </body>
+
 </html>
